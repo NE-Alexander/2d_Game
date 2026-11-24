@@ -12,7 +12,7 @@ public class PlatformerController : MonoBehaviour
     [SerializeField] private LayerMask groundLayer;
     
     private Rigidbody2D rb;
-    private bool isGrounded;
+    private bool isGrounded = false;
     private float moveInput;
     
     void Start()
