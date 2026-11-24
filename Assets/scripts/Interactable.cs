@@ -10,7 +10,7 @@ public class Interactable : MonoBehaviour
         // If player is in range and presses E
         if (playerInRange && Input.GetKeyDown(KeyCode.E))
         {
-            DialogueManager.Instance.ShowDialogue(dialogueText);
+           // DialogueManager.Instance.ShowDialogue(dialogueText);
         }
     }
 
@@ -20,6 +20,7 @@ public class Interactable : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             playerInRange = true;
+            Debug.Log("Player entered interaction range.");
         }
     }
 
@@ -29,6 +30,7 @@ public class Interactable : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             playerInRange = false;
+            Debug.Log("Player left interaction range.");
         }
     }
 }

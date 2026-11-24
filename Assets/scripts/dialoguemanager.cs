@@ -1,10 +1,10 @@
 using TMPro;
 using UnityEngine;
 
-public class dialoguemanager
+public class dialoguemanager : MonoBehaviour
 
 {
-    public static DialogueManager Instance; // Singleton for easy access
+    public static dialoguemanager Instance; // Singleton for easy access
 
     public GameObject dialoguePanel; // UI panel containing the textbox
     public TMP_Text dialogueText;    // TextMeshPro text component

@@ -7,7 +7,7 @@ public class PlatformerController : MonoBehaviour
     [SerializeField] private float jumpForce = 12f;
     
     [Header("Ground Check")]
-    [SerializeField] private Transform groundCheck;
+    public GameObject groundCheck;
     [SerializeField] private float groundCheckRadius = 0.2f;
     [SerializeField] private LayerMask groundLayer;
     
@@ -29,10 +29,11 @@ public class PlatformerController : MonoBehaviour
     {
         // Get horizontal input
         moveInput = Input.GetAxisRaw("Horizontal");
-        
+
         // Check if grounded
-        isGrounded = Physics2D.OverlapCircle(groundCheck.position, groundCheckRadius, groundLayer);
-        
+        //isGrounded = Physics2D.OverlapCircle(groundCheck.transform.position, groundCheckRadius, groundLayer);
+        isGrounded = Physics2D.OverlapCircle(transform.position + Vector3.up * .6f, groundCheckRadius, groundLayer);
+
         // Jump input
         if (Input.GetButtonDown("Jump") && isGrounded)
         {
@@ -52,7 +53,7 @@ public class PlatformerController : MonoBehaviour
         if (groundCheck != null)
         {
             Gizmos.color = Color.red;
-            Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+            Gizmos.DrawWireSphere(groundCheck.transform.position, groundCheckRadius);
         }
     }
 }
