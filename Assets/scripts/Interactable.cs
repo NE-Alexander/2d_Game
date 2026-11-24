@@ -2,15 +2,33 @@ using UnityEngine;
 
 public class Interactable : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [TextArea] public string dialogueText; // Text to display in the textbox
+    private bool playerInRange = false;
 
-    // Update is called once per frame
     void Update()
     {
-        
+        // If player is in range and presses E
+        if (playerInRange && Input.GetKeyDown(KeyCode.E))
+        {
+            DialogueManager.Instance.ShowDialogue(dialogueText);
+        }
+    }
+
+    // Detect when player enters interaction range
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            playerInRange = true;
+        }
+    }
+
+    // Detect when player leaves interaction range
+    private void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Player"))
+        {
+            playerInRange = false;
+        }
     }
 }
