@@ -41,7 +41,7 @@ Grid:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1357474548829025556}
   m_Enabled: 1
-  m_CellSize: {x: 15.515625, y: 16.84375, z: 0}
+  m_CellSize: {x: 5.226316, y: 5.673684, z: 0}
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
@@ -75,7 +75,8 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 6412259892944811105}
   m_Father: {fileID: 5594001315622956722}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1839735485 &7403916641453429196
@@ -139,7 +140,7 @@ Tilemap:
       e33: 1
   m_TileColorArray:
   - m_RefCount: 1
-    m_Data: {r: 0.971133, g: 0.6007206, b: 0.66238725, a: 1}
+    m_Data: {r: 0.9197691, g: 0.45818478, b: 0.485801, a: 1}
   - m_RefCount: 1
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
@@ -216,13 +217,75 @@ TilemapRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_ChunkSize: {x: 32, y: 32, z: 32}
-  m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
+  m_ChunkCullingBounds: {x: 2.113158, y: 2.336842, z: 0}
   m_MaxChunkCount: 16
   m_MaxFrameAge: 16
   m_SortOrder: 0
   m_Mode: 0
   m_DetectChunkCullingBounds: 0
---- !u!114 &5110701767024274196
+--- !u!1001 &3866738001741466476
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2091813822380307140}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_Name
+      value: purple floor
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -7.8394737
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.836842
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+--- !u!4 &6412259892944811105 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 854b6c446857ea949af20793e6ea388f, type: 3}
+  m_PrefabInstance: {fileID: 3866738001741466476}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &4903833082079967366
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
