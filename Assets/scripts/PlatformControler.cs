@@ -15,6 +15,8 @@ public class PlatformControler : MonoBehaviour
     private bool isGrounded;
     private float moveInput;
 
+    public int collectableCount = 0;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();

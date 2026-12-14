@@ -7304,7 +7304,8 @@ GameObject:
   m_Component:
   - component: {fileID: 640366340}
   - component: {fileID: 640366339}
-  - component: {fileID: 640366341}
+  - component: {fileID: 640366342}
+  - component: {fileID: 640366343}
   m_Layer: 0
   m_Name: spiritcollectable
   m_TagString: Untagged
@@ -7386,13 +7387,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &640366341
-CapsuleCollider:
+--- !u!114 &640366342
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 640366338}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &640366343
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 640366338}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -7401,14 +7417,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &643390164
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -7629,11 +7656,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: 9e01a446c0687614abd7272e8d961eb4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.759
+      value: -5.79
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: 9e01a446c0687614abd7272e8d961eb4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.837
+      value: -0.82
       objectReference: {fileID: 0}
     - target: {fileID: 7878350319992209165, guid: 9e01a446c0687614abd7272e8d961eb4, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7777,6 +7804,7 @@ MonoBehaviour:
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+  collectableCount: 0
 --- !u!1001 &665550062
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8526,7 +8554,8 @@ GameObject:
   m_Component:
   - component: {fileID: 760113189}
   - component: {fileID: 760113188}
-  - component: {fileID: 760113190}
+  - component: {fileID: 760113191}
+  - component: {fileID: 760113192}
   m_Layer: 0
   m_Name: spiritcollectable (3)
   m_TagString: Untagged
@@ -8608,13 +8637,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &760113190
-CapsuleCollider:
+--- !u!114 &760113191
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 760113187}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &760113192
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760113187}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -8623,14 +8667,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &760629520
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9179,6 +9234,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: -8435245712485981826, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+--- !u!1001 &790642390
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1044335340}
+    m_Modifications:
+    - target: {fileID: -2253911629886400664, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_Name
+      value: purple grass (180)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 9.47
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -8.997
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: -8435245712485981826, guid: 07e846f2277599f45b4b12187450930b, type: 3}
 --- !u!1001 &796128614
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9680,7 +9792,8 @@ GameObject:
   m_Component:
   - component: {fileID: 850788921}
   - component: {fileID: 850788920}
-  - component: {fileID: 850788922}
+  - component: {fileID: 850788923}
+  - component: {fileID: 850788924}
   m_Layer: 0
   m_Name: spiritcollectable (1)
   m_TagString: Untagged
@@ -9762,13 +9875,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &850788922
-CapsuleCollider:
+--- !u!114 &850788923
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 850788919}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &850788924
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 850788919}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -9777,14 +9905,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &855178521
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9970,6 +10109,11 @@ PrefabInstance:
 Transform:
   m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
   m_PrefabInstance: {fileID: 882739715}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &884074982 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7878350319992209165, guid: 07e846f2277599f45b4b12187450930b, type: 3}
+  m_PrefabInstance: {fileID: 790642390}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &889835186 stripped
 Transform:
@@ -11302,6 +11446,7 @@ Transform:
   - {fileID: 842969094}
   - {fileID: 997681905}
   - {fileID: 1035940972}
+  - {fileID: 884074982}
   - {fileID: 796128615}
   - {fileID: 1814871447}
   - {fileID: 943181628}
@@ -11899,7 +12044,7 @@ Transform:
   m_GameObject: {fileID: 1064637805}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalPosition: {x: -4.85, y: -0.21, z: -10}
   m_LocalScale: {x: 0.29167, y: 0.75833, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -12036,7 +12181,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1081834370}
   - component: {fileID: 1081834369}
-  - component: {fileID: 1081834371}
+  - component: {fileID: 1081834372}
+  - component: {fileID: 1081834373}
   m_Layer: 0
   m_Name: spiritcollectable (11)
   m_TagString: Untagged
@@ -12118,13 +12264,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &1081834371
-CapsuleCollider:
+--- !u!114 &1081834372
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1081834368}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &1081834373
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1081834368}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -12133,14 +12294,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &1092887781
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13210,7 +13382,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1240439058}
   - component: {fileID: 1240439057}
-  - component: {fileID: 1240439059}
+  - component: {fileID: 1240439060}
+  - component: {fileID: 1240439061}
   m_Layer: 0
   m_Name: spiritcollectable (8)
   m_TagString: Untagged
@@ -13292,13 +13465,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &1240439059
-CapsuleCollider:
+--- !u!114 &1240439060
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1240439056}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &1240439061
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240439056}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -13307,14 +13495,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &1240759324
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13690,7 +13889,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1271565798}
   - component: {fileID: 1271565797}
-  - component: {fileID: 1271565799}
+  - component: {fileID: 1271565800}
+  - component: {fileID: 1271565801}
   m_Layer: 0
   m_Name: spiritcollectable (10)
   m_TagString: Untagged
@@ -13772,13 +13972,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &1271565799
-CapsuleCollider:
+--- !u!114 &1271565800
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1271565796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &1271565801
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1271565796}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -13787,14 +14002,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &1274346221
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -14982,7 +15208,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1533501837}
   - component: {fileID: 1533501836}
-  - component: {fileID: 1533501838}
+  - component: {fileID: 1533501839}
+  - component: {fileID: 1533501840}
   m_Layer: 0
   m_Name: spiritcollectable (4)
   m_TagString: Untagged
@@ -15064,13 +15291,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &1533501838
-CapsuleCollider:
+--- !u!114 &1533501839
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1533501835}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &1533501840
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1533501835}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -15079,14 +15321,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &1543985678
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16397,6 +16650,7 @@ GameObject:
   - component: {fileID: 1794348443}
   - component: {fileID: 1794348442}
   - component: {fileID: 1794348444}
+  - component: {fileID: 1794348445}
   m_Layer: 0
   m_Name: spiritcollectable (7)
   m_TagString: Untagged
@@ -16508,13 +16762,25 @@ CapsuleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.5625}
   m_Size: {x: 0.375, y: 0.8125}
   m_Direction: 0
+--- !u!114 &1794348445
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1794348441}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
 --- !u!1001 &1803811745
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17007,6 +17273,7 @@ GameObject:
   - component: {fileID: 1861567070}
   - component: {fileID: 1861567069}
   - component: {fileID: 1861567071}
+  - component: {fileID: 1861567072}
   m_Layer: 0
   m_Name: spiritcollectable (5)
   m_TagString: Untagged
@@ -17118,13 +17385,25 @@ CapsuleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.5625}
   m_Size: {x: 0.375, y: 0.8125}
   m_Direction: 0
+--- !u!114 &1861567072
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1861567068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
 --- !u!1001 &1861811777
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17503,6 +17782,7 @@ GameObject:
   - component: {fileID: 1901024318}
   - component: {fileID: 1901024317}
   - component: {fileID: 1901024319}
+  - component: {fileID: 1901024320}
   m_Layer: 0
   m_Name: spiritcollectable (6)
   m_TagString: Untagged
@@ -17614,13 +17894,25 @@ CapsuleCollider2D:
   m_CallbackLayers:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0.5625}
   m_Size: {x: 0.375, y: 0.8125}
   m_Direction: 0
+--- !u!114 &1901024320
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1901024316}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
 --- !u!1001 &1917505943
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17693,7 +17985,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1918840001}
   - component: {fileID: 1918840000}
-  - component: {fileID: 1918840002}
+  - component: {fileID: 1918840003}
+  - component: {fileID: 1918840004}
   m_Layer: 0
   m_Name: spiritcollectable (2)
   m_TagString: Untagged
@@ -17775,13 +18068,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &1918840002
-CapsuleCollider:
+--- !u!114 &1918840003
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1918839999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &1918840004
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1918839999}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -17790,14 +18098,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1001 &1919844427
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -18909,7 +19228,8 @@ GameObject:
   m_Component:
   - component: {fileID: 2112608928}
   - component: {fileID: 2112608927}
-  - component: {fileID: 2112608929}
+  - component: {fileID: 2112608930}
+  - component: {fileID: 2112608931}
   m_Layer: 0
   m_Name: spiritcollectable (9)
   m_TagString: Untagged
@@ -18991,13 +19311,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1653106234}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!136 &2112608929
-CapsuleCollider:
+--- !u!114 &2112608930
+MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2112608926}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ce5f66d11fb9b54ab85720f53a0b0b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CollectableScript
+--- !u!70 &2112608931
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2112608926}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -19006,14 +19341,25 @@ CapsuleCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.1875
-  m_Height: 0.8125
-  m_Direction: 1
-  m_Center: {x: 0, y: 0.5625, z: 0}
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.5625}
+  m_Size: {x: 0.375, y: 0.8125}
+  m_Direction: 0
 --- !u!1 &2124916326
 GameObject:
   m_ObjectHideFlags: 0
