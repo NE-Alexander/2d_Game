@@ -12,6 +12,7 @@ public class CharacterMovement : MonoBehaviour
     bool isFlippedX = false;
     bool playerFrozen = false;
     int electricPlantKnockBackForce = 200;
+
     #endregion
     #region Ground Check Variables
     public LayerMask groundLayer;   // LayerMask to determine what is considered ground
